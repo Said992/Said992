@@ -1,4 +1,4 @@
-# Hi, I'm Said Moussa Isman 👋
+# Hello, I'm Said Moussa Isman 👋
 
 ## About Me
 
@@ -72,4 +72,4 @@ Malmö University, Sweden
 
 ## Connect With Me
 
-[LinkedIn](YOUR_LINKEDIN_URL)
+[LinkedIn](https://www.linkedin.com/in/said-moussa-isman-003468407/)
