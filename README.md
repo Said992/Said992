@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Said Moussa Isman 👋
 
-<!--
-**Said992/Said992** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+I'm a Computer Engineering student at Malmö University
+with a strong interest in software development,
+backend engineering and distributed systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy solving technical problems, developing
+reliable software and exploring new technologies
+through practical projects.
+
+I'm currently looking for junior developer positions,
+student opportunities and thesis projects.
+
+## Technical Interests
+
+- Software Development
+- Backend Development
+- Distributed Systems
+- Software Architecture
+- Embedded Systems
+- Software Testing
+
+## Featured Projects
+
+### ResQ – Distributed Evacuation System
+A distributed evacuation system using ESP32,
+wireless communication and dynamic pathfinding.
+
+### Barber Booking System
+A desktop application designed to manage appointments,
+customers, services and barber availability.
+
+### Backend Development
+Backend applications using Node.js, HTTP APIs
+and automated testing.
+
+## Education
+
+Computer Engineering (B.Sc. in Engineering)
+Malmö University, Sweden
+
+## Connect With Me
+
+- LinkedIn: [Add your LinkedIn link]
