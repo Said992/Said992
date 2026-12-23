@@ -1,17 +1,18 @@
-# Said Moussa Isman 
+# Hi, I'm Said Moussa Isman 👋
 
 ## About Me
 
-I'm a Computer Engineering student at Malmö University
+I am a Computer Engineering student at Malmö University
 with a strong interest in software development,
-backend engineering and distributed systems.
+embedded systems and IoT.
 
-I enjoy solving technical problems, developing
-reliable software and exploring new technologies
-through practical projects.
+I enjoy solving technical problems, understanding how
+software interacts with hardware, and developing reliable,
+maintainable and well-structured software.
 
-I'm currently looking for junior developer positions,
-student opportunities and thesis projects.
+My technical interests include embedded programming,
+object-oriented programming, distributed systems
+and software architecture.
 
 ## Technical Interests
 
