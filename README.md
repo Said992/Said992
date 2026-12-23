@@ -1,4 +1,4 @@
-# Hi, I'm Said Moussa Isman 👋
+Said Moussa Isman 
 
 ## About Me
 
